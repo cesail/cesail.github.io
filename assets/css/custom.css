@@ -120,12 +120,12 @@ footer {
    margin-top: 50px;
   margin-left: 30px;
    padding: 20px auto;
-   text-align: center;
+   text-align: left;
    font-family: 'Roboto', sans-serif;
    font-weight: 400;
-   font-size: 0.9em;
+   font-size: 0.8em;
    display: flex; 
-   justify-content: space-evenly; /* evenly spreads out */
+   /*justify-content: space-evenly;*/ 
    max-width: 500px;
   }
 
