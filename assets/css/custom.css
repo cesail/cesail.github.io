@@ -94,7 +94,7 @@ section {
   border: 1px solid #666;       /* thick border */
   padding: 40px;                /* inner space between border and content */
   margin-top: 0px auto;            /* center the box */
-  width: 680px;
+  width: 580px;
   max-width: 1200px;             /* control width */
   background-color: #fefefe;      /* background inside the frame */
   margin-left: 100px;
