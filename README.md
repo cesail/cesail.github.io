@@ -4,12 +4,19 @@ I received my B.Sc. in Mathematics from the University of British Columbia in 20
 
 ---
 - In Sprint 2027 I work as the Teaching Fellow for CAS MA 684 **Applied Multiple Regression and Multivariable Methods**.
-- In Fall 2026 I was the Teaching Fellow for CAS MA 115F **Statistics I**. 
+
+- In Fall 2026 I was the Teaching Fellow for CAS MA 115F **Statistics I**.
+
 - In Summer 2 2026 I was an online facilitator for CAS MA 121 O2 **Calculus 1**.
-- In Summer 1 2026 I taught CAS MA 116 A1 **Statistics II**.  Course homepage [here](/courses/26s1ma116/). 
-- In Spring 2026 I was the Teaching Fellow for CAS MA 115C **Statistics I**. 
+
+- In Summer 1 2026 I taught CAS MA 116 A1 **Statistics II**.  Course homepage [here](/courses/26s1ma116/).
+
+- In Spring 2026 I was the Teaching Fellow for CAS MA 115C **Statistics I**.
+
 - In Fall 2025 I was the Teaching Fellow for CAS MA 242C **Linear Algebra**.
+
 - In Summer 2 2025 I taught CAS MA 116 B1 **Statistics II**.  Course homepage [here](/courses/25s2ma116/).
+
 - In Summer 1 2025 I taught CAS MA 116 A1 **Statistics II**.  Course homepage [here](/courses/25s1ma116/). 
   
 
