@@ -68,11 +68,11 @@ h1, h2, h3 {
 }
 
 body {
-  background-color: #e3e3e3; /* #eae0c8; */ /* #a47764; */ /* #f8efaa; */
+  background-color: #e3e3e3; 
   font-family: 'Roboto', sans-serif !important;
   font-weight: 400; /* Regular weight */
   font-style: normal;
-  font-size: 0.8em;
+  font-size: 1em;
   color: #333;
 }
 
@@ -88,11 +88,14 @@ section {
   border: 1px solid #666;       /* thick border */
   padding: 40px;                /* inner space between border and content */
   margin-top: 0px auto;            /* center the box */
-  max-width: 1000px;             /* control width */
+  max-width: 1200px;             /* control width */
   background-color: #fefefe;      /* background inside the frame */
   margin-left: 100px;
   margin: auto;
-  
+  font-family: 'Roboto', sans-serif !important;
+  font-weight: 400; /* Regular weight */
+  font-style: normal;
+  font-size: 0.8em;
 }
 
 
