@@ -31,7 +31,7 @@ I received my B.Sc. in Mathematics from the University of British Columbia in 20
 <div class="bottomlinks">
         <!-- <a href="/travel">Travel</a> --> 
       <!-- <a href="/projects">Projects</a> -->
-      Some <a href="/photos">Photos</a> <br>
+       <a href="/photos"> Some Photos</a> <br>
 </div>
 
 
