@@ -3,7 +3,7 @@
 /* @import url('https://fonts.googleapis.com/css2?family=Marvel:ital,wght@0,400;0,700;1,400;1,700&family=Thasadith:ital,wght@0,400;0,700;1,400;1,700&display=swap'); */
 
 .wrapper {
-  width:1200px;
+  width:1000px;
   margin:0 auto
 }
 
@@ -12,6 +12,7 @@ header p.view {
 }
 
 header {
+  width: 280px;
   position: relative;
   right: 20px;
 }
@@ -93,6 +94,7 @@ section {
   border: 1px solid #666;       /* thick border */
   padding: 40px;                /* inner space between border and content */
   margin-top: 0px auto;            /* center the box */
+  width: 680px;
   max-width: 1200px;             /* control width */
   background-color: #fefefe;      /* background inside the frame */
   margin-left: 100px;
