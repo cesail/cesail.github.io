@@ -3,7 +3,7 @@ I am a third year mathematics PhD student at Boston University.  I study represe
 I received my B.Sc. in Mathematics from the University of British Columbia in 2024.  Here is my [CV](/files/CV.pdf) (last updated 04/2026).
 
 ---
-- In <span style="background-color: #e3e3e3; padding: 2px 4px; border-radius: 4px;"> Spring 2027 </span> I work as the Teaching Fellow for CAS MA 684 **Applied Multiple Regression and Multivariable Methods**.
+- In <span style="background-color: #e3e3e3; padding: 2px 4px; border-radius: 4px;"> Spring 2027</span>&nbsp;  I work as the Teaching Fellow for CAS MA 684 <span style="background-color: #e3e3e3; padding: 2px 4px; border-radius: 4px;"> Applied Multiple Regression and Multivariable Methods</span>&nbsp;.
 
 - In `Fall 2026` I was the Teaching Fellow for CAS MA 115F **Statistics I**.
 
